@@ -1,0 +1,4 @@
+python scrape_boundaries.py \
+  --url "https://mapscaping.com/geojson-every-country-in-the-world/" \
+  --outdir ./admin-boundaries \
+  --skip-existing
